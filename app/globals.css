@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #080808;
+  --surface: #0c0c0c;
+  --card: #141414;
+  --border: rgba(255, 255, 255, 0.1);
+}
+
+body {
+  background: var(--bg);
+  color: #e0e0e0;
+}
